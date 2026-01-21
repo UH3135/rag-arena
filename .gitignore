@@ -35,3 +35,7 @@ htmlcov/
 
 # Jupyter
 .ipynb_checkpoints/
+
+# Environment
+.env
+uv.lock
